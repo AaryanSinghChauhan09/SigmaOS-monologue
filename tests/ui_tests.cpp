@@ -102,7 +102,7 @@ QtObject {
         engine.load(QUrl("qrc:/Main.qml")); QVERIFY(!engine.rootObjects().isEmpty());
         auto *window=qobject_cast<QQuickWindow*>(engine.rootObjects().first()); QVERIFY(window);
         QVERIFY(QTest::qWaitForWindowExposed(window)); window->requestActivate(); QTest::qWait(100);
-        // The chrome follows a light Omarchy theme live, dialogs included, and goes back to dark; the camera area stays black.
+        // The chrome follows a light SigmaOS theme live, dialogs included, and goes back to dark; the camera area stays black.
         auto *help=window->findChild<QObject*>("helpDialog"); QVERIFY(help);
         auto helpBackground=[&] { return help->property("background").value<QQuickItem*>()->property("color").value<QColor>(); };
         auto bottomBar=[&] { const auto image=window->grabWindow(); return image.pixelColor(4,image.height()-4); };

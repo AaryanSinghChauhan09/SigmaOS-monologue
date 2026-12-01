@@ -19,7 +19,7 @@ int main(int argc,char *argv[]) {
     app.setWindowIcon(QIcon(":/monologue.svg"));
     QQuickStyle::setStyle("Material");
     // Installed before anything is translated, and every qsTr() binding is
-    // re-evaluated when the Omarchy language changes.
+    // re-evaluated when the SigmaOS language changes.
     Translator translator;
     app.installTranslator(&translator);
     Theme theme;

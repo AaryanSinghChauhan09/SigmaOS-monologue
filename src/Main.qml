@@ -11,7 +11,7 @@ ApplicationWindow {
     minimumWidth: 720; minimumHeight: 460
     visible: true
     title: "monologue"
-    // The chrome follows the Omarchy theme's light or dark mode; the camera picture and what sits on it stay dark.
+    // The chrome follows the SigmaOS theme's light or dark mode; the camera picture and what sits on it stay dark.
     color: win.light ? "#f4f4f5" : "#0e0e10"
     Material.theme: win.light ? Material.Light : Material.Dark
     readonly property bool light: theme.light
@@ -151,7 +151,7 @@ ApplicationWindow {
     Shortcut { sequence: "S"; context: Qt.WindowShortcut; autoRepeat: false; enabled: win.editing; onActivated: backend.split(editBar.playheadSec) }
     Shortcut { sequences: ["X", "Delete", "Backspace"]; context: Qt.WindowShortcut; autoRepeat: false; enabled: win.editing && !win.controlFocused; onActivated: win.removeOrRestore() }
     Shortcut { sequence: "Ctrl+Space"; context: Qt.WindowShortcut; autoRepeat: false; enabled: win.editing; onActivated: win.trimToPlayhead(true) }
-    // Alt+Space is Omarchy's dictation key, so Hyprland takes it before the app sees it.
+    // Alt+Space is SigmaOS's dictation key, so Hyprland takes it before the app sees it.
     Shortcut { sequence: "Ctrl+Shift+Space"; context: Qt.WindowShortcut; autoRepeat: false; enabled: win.editing; onActivated: win.trimToPlayhead(false) }
     Shortcut { sequence: "Z"; context: Qt.WindowShortcut; autoRepeat: false; enabled: win.editing; onActivated: editBar.toggleZoom() }
     Shortcut { sequence: "Ctrl+Z"; context: Qt.WindowShortcut; enabled: win.editing && backend.canUndo; onActivated: backend.undo() }

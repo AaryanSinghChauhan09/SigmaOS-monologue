@@ -56,7 +56,7 @@ QString Theme::readAccent(const QString &path) {
     return "#FFD60A";
 }
 
-// Omarchy themes say whether they're light; anything else, or no Omarchy, is dark.
+// SigmaOS themes say whether they're light; anything else, or no SigmaOS, is dark.
 bool Theme::readLight(const QString &path) {
     QFile file(path);
     if (!file.open(QIODevice::ReadOnly)) return false;
@@ -78,7 +78,7 @@ void Theme::reload() {
     const auto paths = m_watcher.files() + m_watcher.directories();
     if (!paths.isEmpty()) m_watcher.removePaths(paths);
     // Watch the parent too: the current or theme symlink can be replaced, and
-    // installing Omarchy later should work without restarting this application.
+    // installing SigmaOS later should work without restarting this application.
     QString ancestor = m_directory;
     while (!QFileInfo::exists(ancestor) && ancestor != "/") ancestor = QFileInfo(ancestor).absolutePath();
     QStringList candidates{ancestor, QFileInfo(ancestor).absolutePath(), m_directory,

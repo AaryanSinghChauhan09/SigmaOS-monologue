@@ -235,8 +235,8 @@ private slots:
         QVERIFY(translator.translate("Backend","Quit").isNull());
         QVERIFY(write(dir.filePath("language"),"da\n")); QTRY_COMPARE(translator.language(),QString("da"));
         QVERIFY(translator.translate("Backend","Save").isNull());
-        // A first pick can create Omarchy's config directory, too.
-        const QString later=dir.filePath("config/omarchy/language");
+        // A first pick can create SigmaOS's config directory, too.
+        const QString later=dir.filePath("config/sigmaos/language");
         Translator fresh(later,dir.path());
         QCOMPARE(fresh.language(),QString("en"));
         QVERIFY(QDir().mkpath(QFileInfo(later).absolutePath()));
