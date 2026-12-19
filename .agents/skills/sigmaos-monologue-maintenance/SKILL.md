@@ -1,6 +1,6 @@
 ---
 name: sigmaos-monologue-maintenance
-description: Maintain SigmaOS-monologue (sigmaos): Maintain SigmaOS-monologue implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-monologue (sigmaos): Maintain SigmaOS-monologue implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-monologue Maintenance & Parity Skill
