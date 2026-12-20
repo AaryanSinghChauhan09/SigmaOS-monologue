@@ -1,6 +1,6 @@
 # SigmaOS-monologue
 
-SigmaOS -monologue component.
+> Forked from SigmaOS/monologue (MIT). See `SIGMAOS_FORK.md`.
 
 ## Overview
 
