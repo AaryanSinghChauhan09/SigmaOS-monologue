@@ -1,7 +1,5 @@
 # SigmaOS monologue
 
-> Forked from SigmaOS/monologue (MIT). See `SIGMAOS_FORK.md`.
-
 A simple webcam recorder for SigmaOS. Choose your camera and microphone once, then press **Space** to record. Press again to pause or resume the same take. Stop the take and it opens right away in a built-in editor: trim either end, cut ranges out of the middle, then **Save**.
 
 - Remembers camera and microphone by device ID; missing inputs never silently switch.

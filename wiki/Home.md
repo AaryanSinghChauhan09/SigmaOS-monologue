@@ -1,7 +1,5 @@
 # SigmaOS-monologue
 
-> Forked from SigmaOS/monologue (MIT). See `SIGMAOS_FORK.md`.
-
 ## Overview
 
 `SigmaOS-monologue` is a SigmaOS component repository. It follows the fleet-wide
