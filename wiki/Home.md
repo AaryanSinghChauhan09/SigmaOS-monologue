@@ -2,7 +2,7 @@
 
 ## Overview
 
-`SigmaOS-monologue` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-monologue` — Webcam recorder with built-in clip editor — camera/mic selection, pause/resume, trim, H.264 MP4 export. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
