@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS -monologue component
+- **Description:** Webcam recorder with built-in clip editor — camera/mic selection, pause/resume, trim, H.264 MP4 export
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `monologue` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
