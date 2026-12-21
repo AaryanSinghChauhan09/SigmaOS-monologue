@@ -1,6 +1,6 @@
 [component]
 name = "monologue"
-description = "SigmaOS-monologue — Multimedia component for SigmaOS."
+description = "Webcam recorder with built-in clip editor — camera/mic selection, pause/resume, trim, H.264 MP4 export"
 id = "sigmaos-monologue"
 kind = "component"
 license = "GPL-3.0-or-later"
