@@ -1,6 +1,6 @@
 # SigmaOS-monologue Component Wiki
 
-SigmaOS SigmaOS-monologue component
+Webcam recorder with built-in clip editor — camera/mic selection, pause/resume, trim, H.264 MP4 export
 
 ## Overview
 
