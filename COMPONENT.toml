@@ -1,6 +1,6 @@
 [component]
 name = "monologue"
-description = "> Forked from SigmaOS/monologue (MIT). See `SIGMAOS_FORK.md`"
+description = "SigmaOS-monologue — Multimedia component for SigmaOS."
 id = "sigmaos-monologue"
 kind = "component"
 license = "GPL-3.0-or-later"
