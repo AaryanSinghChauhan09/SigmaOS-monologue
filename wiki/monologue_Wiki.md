@@ -6,7 +6,7 @@ Webcam recorder with built-in clip editor — camera/mic selection, pause/resume
 
 SigmaOS-monologue is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-monologue`
 
 **Depends on:** (none)
 
