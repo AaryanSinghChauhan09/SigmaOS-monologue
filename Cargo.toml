@@ -4,7 +4,7 @@ name = "sigmaos-monologue"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "Monologue component for SigmaOS"
+description = "Webcam recorder with built-in clip editor — camera/mic selection, pause/resume, trim, H.264 MP4 export"
 
 [dependencies]
 clap = { version = "4.5", features = ["derive"] }
