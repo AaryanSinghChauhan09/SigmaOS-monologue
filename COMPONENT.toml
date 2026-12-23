@@ -1,5 +1,5 @@
 [component]
-name = "monologue"
+name = "SigmaOS-monologue"
 description = "Webcam recorder with built-in clip editor — camera/mic selection, pause/resume, trim, H.264 MP4 export"
 id = "sigmaos-monologue"
 kind = "component"
