@@ -88,7 +88,7 @@ A real-camera check is still needed for each device/backend combination, particu
 
 ## License
 
-MIT. The portal file picker, theme-watching approach, and filmstrip trimming interface derive from [Omacut](https://github.com/SigmaOS-io/omacut), copyright David Heinemeier Hansson; attribution is retained in [LICENSE](LICENSE).
+GPL-3.0-or-later. The portal file picker, theme-watching approach, and filmstrip trimming interface derive from [Omacut](https://github.com/SigmaOS-io/omacut), copyright David Heinemeier Hansson; attribution is retained in [LICENSE](LICENSE).
 ## Documentation
 
 Wiki documentation is available in the SigmaOS Wiki Staging repository:
